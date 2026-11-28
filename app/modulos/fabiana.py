@@ -1,6 +1,6 @@
 import random
 
-def estimar_pi() :
+def ejecutar() :
     puntos_dentro = 0
     total_puntos = 100
     for _ in range(total_puntos):
@@ -10,9 +10,10 @@ def estimar_pi() :
         if x**2 + y**2 <= 1.0:
             puntos_dentro += 1
             
-    pi_estimado: float = (puntos_dentro / total_puntos) * 4.0
-    print(estimar_pi(1000000))
+    pi_estimado = (puntos_dentro / total_puntos) * 4.0
+    print(pi_estimado)
     
-
+if __name__=="__main__":
+    ejecutar()
 
  
